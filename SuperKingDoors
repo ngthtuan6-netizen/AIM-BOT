@@ -1,0 +1,13 @@
+-- Script Nghĩa: Auto Aim + Flick Shot
+local aimActive = true
+local fireActive = true
+local targetColor = 0xFF00FF00
+
+while aimActive do
+    target = findTargetColor(targetColor)
+    if target then
+        moveTo(target.x, target.y)
+        if fireActive then tap() end
+    end
+    sleep(10)
+end
